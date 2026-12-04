@@ -61,6 +61,8 @@ Content-Type: application/json;
 
 # Outwards
 - **[<code style="background-color:#009D77">POST</code> /Outwards](Outwards/README.md)** Creates an outwards request.
+# Webhooks
+- **[Webhooks](Webhook/README.md)** Real-time notifications pushed to your system: **Stock Change** and **Outwards Status & Tracking**. Contact Zappy to arrange setup.
 # Stock Level
 - Please contact us to arrange the setup of your StockLevel webhook.
 # Outwards Order Tracking
